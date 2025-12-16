@@ -1,0 +1,49 @@
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.contentWrapper {
+  max-width: 600px;
+  width: 100%;
+  padding: 24px;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.content > svg {
+  width: 60px;
+  height: 60px;
+  color: #db4846; /* красный баг */
+  animation: bounce 1.5s infinite;
+}
+
+.buttonWrapper button {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+}
+.buttonWrapper svg {
+  width: 20px;
+  height: 20px;
+}
+
+@keyframes bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}

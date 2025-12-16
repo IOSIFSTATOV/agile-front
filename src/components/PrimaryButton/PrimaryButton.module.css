@@ -1,0 +1,24 @@
+.primaryButton {
+  background-color: #1d1d26;
+  color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 14px;
+  height: 40px; /* подгоняем под input */
+  padding: 12px;
+  transition: background-color 0.2s;
+}
+
+.primaryButton:hover {
+  background-color: #292938;
+}
+
+.primaryButton:active {
+  background-color: #292938;
+}
+
+.icon {
+  display: flex;
+  align-items: center;
+}

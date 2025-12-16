@@ -1,0 +1,38 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.container label {
+  margin-bottom: 4px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #444;
+  padding-left: 12px;
+}
+
+.container input,
+.container select {
+  padding: 8px 12px;
+  border: none;
+  box-shadow: 0 0 0 1px #ddd;
+  border-radius: 12px;
+  font-size: 14px;
+  height: 40px; /* одинаковая высота */
+  box-sizing: border-box;
+  background: #fff;
+}
+
+.container input[type='date'] {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+}
+
+.container input:focus,
+.container select:focus {
+  outline: none;
+  border: 1px solid #1d1d26;
+  box-shadow: 0 0 0 2px #e0e0e0;
+}

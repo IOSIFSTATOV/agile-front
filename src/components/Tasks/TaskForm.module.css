@@ -1,0 +1,16 @@
+.container {
+  margin-left: 130px;
+  margin-top: 40px;
+}
+
+.formWrapper {
+  display: flex;
+  justify-content: center;
+}
+
+.formWrapper form {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+  align-items: flex-end;
+}

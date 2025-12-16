@@ -1,0 +1,17 @@
+.editCell {
+  vertical-align: top; /* ячейка тянется вниз если появляется ошибка */
+  padding: 4px 8px;
+}
+
+.inputWrapper {
+  display: flex;
+  flex-direction: column;
+}
+
+.helperText {
+  text-align: center;
+  color: red;
+  font-size: 12px;
+  margin-top: 2px;
+  line-height: 1.2;
+}

@@ -1,0 +1,15 @@
+.container {
+  margin-left: 130px;
+  margin-top: 40px;
+}
+.actionsWrapper {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  justify-content: left;
+}
+.actionsWrapper svg {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
